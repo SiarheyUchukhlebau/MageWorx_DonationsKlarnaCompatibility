@@ -24,7 +24,7 @@ class Validator
             return false;
         }
 
-        if (0 >= $customData['donation']['amount']) {
+        if (0 >= $customData['donation']['total_amount']) {
             return false;
         }
 

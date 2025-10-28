@@ -39,7 +39,9 @@ class Processor
 
         $customData['donation'] = [
             'unit_price' => $this->calculator->getUnitPrice(),
-            'amount' => $this->calculator->getTotalAmount(),
+            'total_amount' => $this->calculator->getTotalAmount(),
+            'tax_rate' => $this->calculator->getTaxRate(),
+            'tax_amount' => $this->calculator->getTaxAmount(),
             'reference' => $this->calculator->getReference(),
             'title' => $this->calculator->getTitle()
         ];
