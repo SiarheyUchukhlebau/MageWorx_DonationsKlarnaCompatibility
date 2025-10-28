@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+    Copyright © MageWorx. All rights reserved.
+    See LICENSE.txt for license details.
+ -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- New klarna payment compatibility -->
+    <type name="Klarna\KlarnaApi\Model\SharedComponents\OrderLines\Processing\Container\Parameter">
+        <arguments>
+            <argument name="entities" xsi:type="array">
+                <item name="donations" xsi:type="object">\MageWorx\DonationsKlarnaCompatibility\Model\Klarna\SharedComponents\OrderLines\Processing\Items\Donation\Handler</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="MageWorx\DonationsKlarnaCompatibility\Model\Klarna\SharedComponents\OrderLines\Processing\Items\Donation\Calculator">
+        <arguments>
+            <argument name="cart" xsi:type="object">Magento\Quote\Model\Quote\Proxy</argument>
+        </arguments>
+    </type>
+</config>

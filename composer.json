@@ -1,0 +1,22 @@
+{
+    "name": "mageworx/module-donations-klarna-compatibility",
+    "description": "MageWorx Donations and Klarna Payments compatibility module",
+    "require": {
+        "mageworx/module-donations": ">=2.2",
+        "klarna/module-payments": ">=11.0"
+    },
+    "type": "magento2-module",
+    "version": "0.0.1",
+    "license": [
+        "OSL-3.0",
+        "AFL-3.0"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MageWorx\\DonationsKlarnaCompatibility\\": ""
+        }
+    }
+}
